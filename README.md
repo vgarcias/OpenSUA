@@ -29,3 +29,7 @@ git push origin v0.2.0
 ```
 
 GitHub Actions (`.github/workflows/publicar.yml`) compila en Windows, macOS y Linux y crea la versión con los paquetes y `SHA256SUMS.txt`.
+
+## Solicitar cambios
+
+Este repositorio no acepta pull requests. Cualquier cambio, corrección o mejora debe solicitarse mediante un *issue*: [Abrir un issue](https://github.com/vgarcias/OpenSUA/issues/new).
