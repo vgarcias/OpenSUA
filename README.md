@@ -36,6 +36,16 @@ GitHub Actions (`.github/workflows/publicar.yml`) compila en Windows, macOS y Li
 
 Este repositorio no acepta pull requests. Cualquier cambio, corrección o mejora debe solicitarse mediante un *issue*: [Abrir un issue](https://github.com/vgarcias/OpenSUA/issues/new).
 
+### Antes de adjuntar un archivo `.SUA`
+
+**Los *issues* son públicos.** Un archivo de pago trae nombres, NSS, RFC, CURP y salarios de los trabajadores: no adjuntes nunca el original. Genera primero una copia anónima con la herramienta de línea de comandos que viene en el paquete:
+
+```
+sua-cli anonimizar-sua original.SUA copia.SUA
+```
+
+La copia sustituye los datos que identifican al patrón y a los trabajadores, y conserva lo necesario para revisar el cálculo: periodo, entidad, folio SUA, prima de riesgos, salarios, días, fechas de movimientos e importes. Revísala antes de adjuntarla y comparte solo la copia. Las capturas de pantalla, los PDF y los TXT exportados también contienen datos personales.
+
 ## Licencia
 
 El código de OpenSUA se publica bajo la licencia [MIT](LICENSE). Las dependencias, como Slint, conservan sus propias licencias; los paquetes incluyen `LICENCIAS-DE-TERCEROS.txt`.
