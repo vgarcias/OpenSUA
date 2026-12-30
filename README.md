@@ -1,6 +1,8 @@
 # OpenSUA
 
-Alternativa abierta al Sistema Único de Autodeterminación (SUA) del IMSS: captura de patrones, trabajadores y movimientos, cálculo de cuotas y lectura/generación de archivos de pago `.SUA`.
+Alternativa abierta al Sistema Único de Autodeterminación (SUA) del IMSS: captura de patrones, trabajadores y movimientos, cálculo de cuotas y lectura y comprobación de archivos de pago `.SUA`.
+
+**No sustituye al SUA oficial del IMSS:** no genera el archivo de pago ni la línea de captura. Los cálculos se comprobaron contra archivos de pago reales de 2006 a 2008; las reglas de años posteriores aún no se han confirmado con casos reales. Revisa siempre el resultado antes de usarlo.
 
 ## Descargas
 
@@ -13,7 +15,7 @@ En [Releases](../../releases) hay paquetes para:
 | macOS Intel | `OpenSUA-<versión>-macos-x86_64.dmg` |
 | Linux x64 | `OpenSUA-Portable-<versión>-linux-x86_64.tar.gz` |
 
-Los ejecutables no están firmados. En macOS, la primera vez abre la app con clic derecho → *Abrir*, o ejecuta `xattr -dr com.apple.quarantine /Applications/OpenSUA.app`.
+Los ejecutables no están firmados. En Windows puede aparecer «Windows protegió su PC»: elige *Más información* → *Ejecutar de todas formas*. En macOS, la primera vez abre la app con clic derecho → *Abrir*, o ejecuta `xattr -dr com.apple.quarantine /Applications/OpenSUA.app`.
 
 ## Estructura
 
@@ -33,3 +35,7 @@ GitHub Actions (`.github/workflows/publicar.yml`) compila en Windows, macOS y Li
 ## Solicitar cambios
 
 Este repositorio no acepta pull requests. Cualquier cambio, corrección o mejora debe solicitarse mediante un *issue*: [Abrir un issue](https://github.com/vgarcias/OpenSUA/issues/new).
+
+## Licencia
+
+El código de OpenSUA se publica bajo la licencia [MIT](LICENSE). Las dependencias, como Slint, conservan sus propias licencias; los paquetes incluyen `LICENCIAS-DE-TERCEROS.txt`.
